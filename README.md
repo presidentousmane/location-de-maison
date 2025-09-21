@@ -1,3 +1,35 @@
+# LocationMaison
+
+This is an Expo React Native project created with `create-expo-app`.
+
+## Get started
+
+1. Install dependencies
+
+```powershell
+npm install
+```
+
+2. Start the app
+
+```powershell
+npx expo start
+```
+
+## Notes: animation Lottie
+
+The welcome screen `app/(auth)/welcome.js` uses a Lottie animation when `lottie-react-native` is available.
+
+If `lottie-react-native` is not installed, the screen falls back to a GIF to avoid crashing the app.
+
+To install Lottie (Expo managed):
+
+```powershell
+expo install lottie-react-native
+# If you use prebuild/EAS you may need to follow additional steps from Expo docs.
+```
+
+If you prefer, I can replace the animation with a local GIF stored in `assets/images` to avoid adding native dependencies.
 # Welcome to your Expo app 👋
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
